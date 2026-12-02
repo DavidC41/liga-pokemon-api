@@ -25,14 +25,3 @@ public class PokemonService {
                 .orElseThrow(() -> new RecursoNoEncontradoException("No existe el Pokémon con id " + id));
     }
 }
-
-@Service
-@RequiredArgsConstructor
-public class EntrenadorService {
-
-    private final EntrenadorRepository entrenadorRepository;
-
-    public List<Entrenador> listar() {
-        return entrenadorRepository.findAll();
-    }
-}

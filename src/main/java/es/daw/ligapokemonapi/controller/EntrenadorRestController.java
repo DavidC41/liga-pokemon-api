@@ -1,6 +1,7 @@
 package es.daw.ligapokemonapi.controller;
 
 import es.daw.ligapokemonapi.entity.Entrenador;
+import es.daw.ligapokemonapi.service.EntrenadorService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
